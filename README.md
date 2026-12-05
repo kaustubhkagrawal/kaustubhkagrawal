@@ -37,7 +37,7 @@
 
 - [mixiopro/skills](https://github.com/mixiopro/skills) - AI agent skills for media generation, workspace management, and creative workflows via Mixio Studio. Works with Claude Code, Cursor, Codex, and MCP-compatible agents. (2 weeks ago)
 - [mixiopro/mixio-cli](https://github.com/mixiopro/mixio-cli) - CLI for Mixio Studio — profiles across orgs, dynamic client for the hosted MCP tool surface (3 weeks ago)
-- [kaustubhkagrawal/omniref](https://github.com/kaustubhkagrawal/omniref) - One MCP interface to search image and video references across many engines, for AI image/video generation agents. (4 weeks ago)
+- [kaustubhkagrawal/omniref](https://github.com/kaustubhkagrawal/omniref) - One MCP interface to search image and video references across many engines, for AI image/video generation agents. (1 month ago)
 
 
 #### Recent pull requests
